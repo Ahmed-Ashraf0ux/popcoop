@@ -1,0 +1,14 @@
+{
+ "format": "coopfuzz-1",
+ "seed": 74,
+ "machines": 3,
+ "durationMs": 14907,
+ "link": {"minLatencyMs": 0, "maxLatencyMs": 0, "loss": 0.000000, "duplicate": 0.000000, "corrupt": 0.000000},
+ "target": "popcoop",
+ "mutations": ["death_all"],
+ "ops": [
+  {"t": 14662, "op": "hit", "m": 1, "a": 2, "b": 36, "c": 0, "d": 0},
+  {"t": 14870, "op": "hit", "m": 2, "a": 2, "b": 40, "c": 0, "d": 0},
+  {"t": 14906, "op": "stale", "m": 0, "a": 1, "b": 29, "c": 0, "d": 0}
+ ]
+}

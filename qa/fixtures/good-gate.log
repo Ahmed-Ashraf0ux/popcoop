@@ -1,0 +1,8 @@
+# gate fixture: a gate that really passed. Used by scorer-selftest.ps1.
+# gate sample started 2026-01-01 00:00:00.000
+2026-01-01 00:00:00.120 INFO    two clients connected, scene KIN_BAT_02
+2026-01-01 00:00:04.500 PASS    clone entered Walk and returned to Idle
+2026-01-01 00:00:05.000 PASS    interaction applied on the peer
+GATE NAME: sample
+GATE RESULT: PASS
+# gate sample ended 2026-01-01 00:00:05.100

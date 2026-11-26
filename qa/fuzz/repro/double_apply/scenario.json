@@ -1,0 +1,12 @@
+{
+ "format": "coopfuzz-1",
+ "seed": 1,
+ "machines": 3,
+ "durationMs": 15000,
+ "link": {"minLatencyMs": 10, "maxLatencyMs": 90, "loss": 0.000000, "duplicate": 0.100204, "corrupt": 0.019612},
+ "target": "popcoop",
+ "mutations": ["double_apply"],
+ "ops": [
+  {"t": 14836, "op": "move", "m": 2, "a": 326, "b": 322, "c": 0, "d": 0}
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "_comment": "PopCoop QA profile for tools/animcheck. Names only, no game files. Positions from qa/probe_bridges.py are centimetres, so units_per_meter is 100. EPlayerAnims names are the ones the bridge reports (net animstate: localAnim / currentAnim); extend the table when a new name shows up as unknown in the report.",
+  "name": "popcoop-tloc",
+  "bones": {
+    "root": "EXPORT:CHARACTER:RIG:Hips",
+    "left_upper_arm": "EXPORT:CHARACTER:RIG:LeftArm",
+    "left_hand": "EXPORT:CHARACTER:RIG:LeftHand",
+    "right_upper_arm": "EXPORT:CHARACTER:RIG:RightArm",
+    "right_hand": "EXPORT:CHARACTER:RIG:RightHand"
+  },
+  "angle_unit": "rad",
+  "units_per_meter": 100.0,
+  "default_category": "misc",
+  "groups": [
+    "Idle", "Walk", "Run", "Jump", "JumpStart", "JumpLoop", "JumpLand",
+    "Death", "Attack", "AttackCombo01", "Reload", "Dodge", "Turn", "Aim",
+    "Equip", "Unequip", "Hit", "Block", "Swim", "Fall",
+    "Idle_OutOfCombat", "Walk_OutOfCombat", "Run_OutOfCombat"
+  ],
+  "categories": {
+    "idle": ["Idle", "Idle_OutOfCombat"],
+    "walk": ["Walk", "Walk_OutOfCombat"],
+    "run": ["Run", "Run_OutOfCombat"],
+    "jump": ["Jump", "JumpStart", "JumpLoop", "JumpLand", "Fall"],
+    "death": ["Death"],
+    "attack": ["Attack", "AttackCombo01"],
+    "reload": ["Reload"],
+    "dodge": ["Dodge"],
+    "turn": ["Turn"],
+    "aim": ["Aim"],
+    "equip": ["Equip", "Unequip"],
+    "hit": ["Hit"],
+    "block": ["Block"],
+    "misc": ["Swim"]
+  },
+  "thresholds": {
+    "interp_delay_ms": 350.0,
+    "latency_allow_ms": 250.0
+  }
+}

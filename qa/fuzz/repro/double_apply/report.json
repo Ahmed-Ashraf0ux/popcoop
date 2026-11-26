@@ -1,0 +1,38 @@
+{
+ "format": "coopfuzz-report-1",
+ "seed": 1,
+ "machines": 3,
+ "target": "popcoop",
+ "profile": "",
+ "mutations": ["double_apply"],
+ "ops": 1,
+ "virtualMs": 26100,
+ "shrunk_from": {"ops": 378, "machines": 3, "durationMs": 15000}, "shrink_runs": 16,
+ "replay": "coopfuzz --replay fail_seed1_double_apply.min.scenario.json",
+ "violations": [{"invariant": "double_apply", "detail": "applied twice: m0 t=14926 intent ref=#102 epoch=0 seq=1 origin=2 idem=720000000000001 wepoch=0", "tMs": 14926}],
+ "stats": {"apply_events": 15, "corrupt_dropped": 1, "event_batches_sent": 10, "intent_batches_received": 2, "intent_batches_sent": 2, "move_intents": 1, "moves_applied": 2, "net_corrupt": 1, "net_dup": 1, "net_lost": 0, "net_sent": 23, "op_move": 1, "own_echoes": 2, "own_events": 4, "own_grants": 4, "player_pos_broadcasts": 2, "reject_duplicate event": 7, "reject_own echo": 2},
+ "ownership_log": [
+  {"t": 0, "ord": 1, "kind": 0, "ref": 512, "owner": 0, "prev": -1, "epoch": 1},
+  {"t": 0, "ord": 2, "kind": 0, "ref": 513, "owner": 0, "prev": -1, "epoch": 1},
+  {"t": 0, "ord": 3, "kind": 0, "ref": 514, "owner": 0, "prev": -1, "epoch": 1},
+  {"t": 0, "ord": 4, "kind": 0, "ref": 515, "owner": 0, "prev": -1, "epoch": 1}
+ ],
+ "apply_log": [
+  {"t": 14886, "ord": 5, "m": 0, "kind": "playerpos", "ref": 258, "epoch": 0, "seq": 1, "origin": 2, "idem": 288230376151711745, "accepted": true, "why": ""},
+  {"t": 14886, "ord": 6, "m": 0, "kind": "intent", "ref": 258, "epoch": 0, "seq": 1, "origin": 2, "idem": 513410357520236545, "accepted": true, "why": ""},
+  {"t": 14926, "ord": 7, "m": 0, "kind": "playerpos", "ref": 258, "epoch": 0, "seq": 2, "origin": 2, "idem": 288230376151711746, "accepted": true, "why": ""},
+  {"t": 14926, "ord": 8, "m": 0, "kind": "intent", "ref": 258, "epoch": 0, "seq": 1, "origin": 2, "idem": 513410357520236545, "accepted": true, "why": ""},
+  {"t": 14926, "ord": 9, "m": 2, "kind": "playerpos", "ref": 258, "epoch": 0, "seq": 1, "origin": 2, "idem": 288230376151711745, "accepted": false, "why": "own echo"},
+  {"t": 14936, "ord": 10, "m": 1, "kind": "playerpos", "ref": 258, "epoch": 0, "seq": 1, "origin": 2, "idem": 288230376151711745, "accepted": true, "why": ""},
+  {"t": 14956, "ord": 11, "m": 1, "kind": "pos", "ref": -1, "epoch": 0, "seq": 0, "origin": -1, "idem": 72057594037927937, "accepted": false, "why": "duplicate event"},
+  {"t": 14976, "ord": 12, "m": 2, "kind": "pos", "ref": -1, "epoch": 0, "seq": 0, "origin": -1, "idem": 72057594037927937, "accepted": false, "why": "duplicate event"},
+  {"t": 14986, "ord": 13, "m": 1, "kind": "pos", "ref": -1, "epoch": 0, "seq": 0, "origin": -1, "idem": 72057594037927937, "accepted": false, "why": "duplicate event"},
+  {"t": 14986, "ord": 14, "m": 1, "kind": "playerpos", "ref": 258, "epoch": 0, "seq": 2, "origin": 2, "idem": 288230376151711746, "accepted": true, "why": ""},
+  {"t": 14996, "ord": 15, "m": 2, "kind": "playerpos", "ref": 258, "epoch": 0, "seq": 2, "origin": 2, "idem": 288230376151711746, "accepted": false, "why": "own echo"},
+  {"t": 15000, "ord": 16, "m": 1, "kind": "pos", "ref": -1, "epoch": 0, "seq": 0, "origin": -1, "idem": 72057594037927938, "accepted": false, "why": "duplicate event"},
+  {"t": 15070, "ord": 17, "m": 2, "kind": "pos", "ref": -1, "epoch": 0, "seq": 0, "origin": -1, "idem": 72057594037927938, "accepted": false, "why": "duplicate event"},
+  {"t": 15080, "ord": 18, "m": 1, "kind": "pos", "ref": -1, "epoch": 0, "seq": 0, "origin": -1, "idem": 72057594037927937, "accepted": false, "why": "duplicate event"},
+  {"t": 15080, "ord": 19, "m": 1, "kind": "pos", "ref": -1, "epoch": 0, "seq": 0, "origin": -1, "idem": 72057594037927938, "accepted": false, "why": "duplicate event"}
+ ],
+ "logs_capped_at": 5000
+}

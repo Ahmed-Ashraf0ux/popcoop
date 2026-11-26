@@ -1,0 +1,13 @@
+{
+ "format": "coopfuzz-1",
+ "seed": 1,
+ "machines": 2,
+ "durationMs": 12287,
+ "link": {"minLatencyMs": 0, "maxLatencyMs": 0, "loss": 0.000000, "duplicate": 0.000000, "corrupt": 0.000000},
+ "target": "popcoop",
+ "mutations": ["stale_accept"],
+ "ops": [
+  {"t": 11036, "op": "save", "m": 0, "a": 0, "b": 0, "c": 0, "d": 0},
+  {"t": 12286, "op": "load", "m": 0, "a": 0, "b": 0, "c": 0, "d": 0}
+ ]
+}
